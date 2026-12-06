@@ -1,0 +1,3 @@
+Proiect: Jurnal financiar pentru studenți
+Scop: Organizarea veniturilor și cheltuielilor studenților.
+
